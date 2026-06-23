@@ -1,0 +1,7 @@
+node_modules/
+dist/
+data/user-config.json
+data/images/
+data/exports/
+.env
+*.log
