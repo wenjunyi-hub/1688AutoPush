@@ -5,3 +5,9 @@ data/images/
 data/exports/
 .env
 *.log
+# 排除
+data/user-config.json
+data/publisher.db*
+data/images/
+data/exports/
+better-sqlite3/build/
